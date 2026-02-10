@@ -1,0 +1,1 @@
+C:\Users\AlvaroG\Desktop\ARFoundation1\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\build\intermediates\cxx\RelWithDebInfo\3f4s5g92\obj\arm64-v8a
