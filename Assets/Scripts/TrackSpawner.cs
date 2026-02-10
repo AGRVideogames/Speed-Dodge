@@ -47,7 +47,12 @@ public class TrackSpawner : MonoBehaviour
         {
             SpawnGas(piece.transform);
         }
-        spawnZ += pieceLength;
+
+        if (spawnZ < 20f)
+        {
+            spawnZ += pieceLength;  
+        }
+       
         trackQueue.Enqueue(piece);
     }
 
